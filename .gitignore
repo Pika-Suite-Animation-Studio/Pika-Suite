@@ -1,0 +1,33 @@
+# .gitignore for Pika Suite (Swift / Xcode)
+
+## Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+*.xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift
+.swiftpm/
+Package.resolved
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+## Temporary
+.permissions-test.txt
+*.swp
+*~
