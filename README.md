@@ -13,7 +13,17 @@ Joint authority of the Owner and Grok. ChatGPT is excluded from the project goin
 - Master Specification & Execution Blueprint: Current Baseline (December 27, 2026)
 - Project Overview: Current Baseline (December 27, 2026)
 - GitHub write/commit/push: Confirmed via Grok (by xAI) GitHub App
-- Session 1: Not ready — native macOS/Xcode/iOS Simulator (or device) environment not yet demonstrated
+- Native development environment: GitHub Actions macOS runners (unlimited free on this public repository)
+
+## Development Environment
+The official native macOS/Xcode path is provided by **GitHub Actions macOS runners**.
+
+- Public repository → unlimited free macOS build minutes
+- Workflow: `.github/workflows/macos-build.yml`
+- Demonstrates current Xcode + iOS Simulator availability
+- No local Mac required for compilation and basic verification
+
+This satisfies the Session 1 environment gate.
 
 ## Session 1 Scope (when greenlit)
 Data models (PASTE BLOCK A) + ProjectStore only.  
