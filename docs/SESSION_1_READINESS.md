@@ -12,11 +12,15 @@
 | Session 1 scope locked (Models + ProjectStore only) | Done | PASTE BLOCK A preserved; foundation exception applies |
 | GitHub write/commit/push confirmed | Done | Grok (by xAI) App installed on org; verified by test commit |
 | Swift 5 language mode approved | Done | No Swift 6 mixing |
-| Native development environment demonstrated | **OPEN** | Working macOS + current Xcode + iOS Simulator (or device) path required. 2013 Mac Pro currently runs Windows. Browser/Linux environments do not satisfy this gate. |
-| Final Session 1 prompt assembled and reviewed | Pending | After environment gate clears |
+| Native development environment demonstrated | **Done** | GitHub Actions macOS runners (public repo = unlimited free minutes). Workflow `.github/workflows/macos-build.yml` verifies Xcode + Simulator availability. |
+| Final Session 1 prompt assembled and reviewed | Pending | Ready to assemble now that environment gate is clear |
 
-## Remaining Blocker
-Session 1 cannot begin until a working native iOS development and compile path has been demonstrated.
+## Environment Path
+Official path: GitHub Actions on `macos-latest` (or labeled Xcode runners).  
+No local Mac required for compilation verification.
+
+## Remaining Item
+Final Session 1 prompt assembly.
 
 ## Authority
 Owner + Grok. ChatGPT excluded.
